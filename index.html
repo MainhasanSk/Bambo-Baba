@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bambo Baba - Natural Bamboo Products | Eco-Friendly Living</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Natural Bamboo Color Palette */
+            --bamboo-dark-green: #2C6705;
+            --bamboo-green: #4a7c59;
+            --bamboo-sage: #6b8e6b;
+            --bamboo-beige: #D2B04C;
+            --bamboo-light: #e8ddb5;
+            --bamboo-cream: #f4ead5;
+            --earth-brown: #8b7355;
+            --dark-text: #2c3e2c;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--dark-text);
+            background: var(--bamboo-cream);
+            overflow-x: hidden;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, var(--bamboo-dark-green) 0%, var(--bamboo-green) 100%);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(44, 103, 5, 0.4);
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .logo-img {
+            width: 60px;
+            height: 60px;
+            background: url('https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?w=200&h=200&fit=crop') center/cover;
+            border-radius: 50%;
+            border: 3px solid var(--bamboo-beige);
+            box-shadow: 0 4px 15px rgba(210, 176, 76, 0.5);
+        }
+
+        .logo h1 {
+            font-family: 'Playfair Display', serif;
+            color: var(--white);
+            font-size: 2rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .logo span {
+            color: var(--bamboo-beige);
+            font-size: 0.8rem;
+            display: block;
+            letter-spacing: 3px;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--bamboo-beige);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .cart-icon {
+            position: relative;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .cart-icon:hover {
+            transform: scale(1.1);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: var(--bamboo-beige);
+            color: var(--dark-text);
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.7rem;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+             background: linear-gradient(135deg, rgba(44, 103, 5, 0.85), rgba(74, 124, 89, 0.85)),
+                        url('https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?w=1600&h=800&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 10rem 2rem;
+            text-align: center;
+            color: var(--white);
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?w=100&h=100&fit=crop');
+            opacity: 0.05;
+            background-repeat: repeat;
+        }
+
+        .hero h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 2.5rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+        }
+
+        .cta-button {
+            background: var(--bamboo-beige);
+            color: var(--dark-text);
+            padding: 1.2rem 3.5rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.4s;
+            box-shadow: 0 8px 25px rgba(210, 176, 76, 0.5);
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(210, 176, 76, 0.7);
+            background: #e5c158;
+        }
+
+        /* Features Section */
+        .features {
+            max-width: 1400px;
+            margin: -5rem auto 4rem;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 35px rgba(44, 103, 5, 0.15);
+            transition: all 0.4s;
+            border: 3px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--bamboo-dark-green), var(--bamboo-beige));
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--bamboo-beige);
+            box-shadow: 0 15px 45px rgba(44, 103, 5, 0.25);
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            background-size: cover;
+            background-position: center;
+            border-radius: 50%;
+            border: 4px solid var(--bamboo-green);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+        }
+
+        .feature-card h3 {
+            color: var(--bamboo-dark-green);
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        /* Products Section */
+        .products-section {
+            max-width: 1400px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            color: var(--bamboo-dark-green);
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--bamboo-green);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        .filter-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: var(--white);
+            color: var(--bamboo-dark-green);
+            border: 2px solid var(--bamboo-green);
+            padding: 0.8rem 2.2rem;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--bamboo-dark-green);
+            color: var(--white);
+            transform: scale(1.05);
+            border-color: var(--bamboo-beige);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 35px rgba(44, 103, 5, 0.15);
+            transition: all 0.4s;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .product-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 55px rgba(44, 103, 5, 0.3);
+            border-color: var(--bamboo-beige);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 280px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-image::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 50%;
+            background: linear-gradient(to top, rgba(0,0,0,0.3), transparent);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--bamboo-beige);
+            color: var(--dark-text);
+            padding: 0.5rem 1.2rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            z-index: 2;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .product-info {
+            padding: 1.8rem;
+        }
+
+        .product-category {
+            color: var(--bamboo-sage);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .product-name {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--dark-text);
+            margin-bottom: 0.7rem;
+        }
+
+        .product-description {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 1.2rem;
+            line-height: 1.6;
+        }
+
+        .product-price {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 1.2rem;
+        }
+
+        .price {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--bamboo-dark-green);
+        }
+
+        .add-to-cart {
+            background: var(--bamboo-dark-green);
+            color: var(--white);
+            border: none;
+            padding: 0.9rem 1.8rem;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+
+        .add-to-cart:hover {
+            background: var(--bamboo-beige);
+            color: var(--dark-text);
+            transform: scale(1.08);
+        }
+
+        /* Rating Stars */
+        .product-rating {
+            display: flex;
+            gap: 0.2rem;
+            margin-bottom: 0.7rem;
+        }
+
+        .star {
+            color: var(--bamboo-beige);
+            font-size: 1rem;
+        }
+
+        /* Newsletter Section */
+        .newsletter {
+            background: linear-gradient(135deg, rgba(44, 103, 5, 0.95), rgba(74, 124, 89, 0.95)),
+                        url('https://images.unsplash.com/photo-1618556450994-a6a128ef0d9d?w=1600&h=600&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 5rem 2rem;
+            margin: 5rem 0;
+            text-align: center;
+            color: var(--white);
+            position: relative;
+        }
+
+        .newsletter h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+        }
+
+        .newsletter p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+        }
+
+        .newsletter-form {
+            max-width: 650px;
+            margin: 2rem auto;
+            display: flex;
+            gap: 1rem;
+        }
+
+        .newsletter-input {
+            flex: 1;
+            padding: 1.2rem 1.8rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            outline: none;
+        }
+
+        .newsletter-btn {
+            background: var(--bamboo-beige);
+            color: var(--dark-text);
+            border: none;
+            padding: 1.2rem 3rem;
+            border-radius: 50px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .newsletter-btn:hover {
+            transform: scale(1.05);
+            background: #e5c158;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-text);
+            color: var(--white);
+            padding: 3.5rem 2rem 1.5rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: var(--bamboo-beige);
+            margin-bottom: 1.2rem;
+            font-size: 1.3rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.7rem;
+        }
+
+        .footer-section a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--bamboo-beige);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1.2rem;
+            font-size: 1.6rem;
+            margin-top: 1.2rem;
+        }
+
+        .social-icons a {
+            color: var(--white);
+            transition: all 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: var(--bamboo-beige);
+            transform: scale(1.2);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* Cart Sidebar */
+        .cart-sidebar {
+            position: fixed;
+            right: -450px;
+            top: 0;
+            width: 450px;
+            height: 100vh;
+            background: var(--white);
+            box-shadow: -5px 0 25px rgba(0, 0, 0, 0.3);
+            transition: right 0.4s;
+            z-index: 2000;
+            overflow-y: auto;
+        }
+
+        .cart-sidebar.active {
+            right: 0;
+        }
+
+        .cart-header {
+            background: var(--bamboo-dark-green);
+            color: var(--white);
+            padding: 1.8rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .close-cart {
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.6rem;
+            cursor: pointer;
+        }
+
+        .cart-items {
+            padding: 1.5rem;
+        }
+
+        .cart-item {
+            display: flex;
+            gap: 1.2rem;
+            padding: 1.2rem;
+            border-bottom: 1px solid #eee;
+            align-items: center;
+        }
+
+        .cart-item-image {
+            width: 70px;
+            height: 70px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 10px;
+        }
+
+        .cart-item-info {
+            flex: 1;
+        }
+
+        .cart-total {
+            padding: 1.8rem;
+            border-top: 3px solid var(--bamboo-dark-green);
+            background: var(--bamboo-cream);
+        }
+
+        .checkout-btn {
+            width: 100%;
+            background: var(--bamboo-dark-green);
+            color: var(--white);
+            border: none;
+            padding: 1.2rem;
+            border-radius: 30px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 1rem;
+            transition: all 0.3s;
+        }
+
+        .checkout-btn:hover {
+            background: var(--bamboo-beige);
+            color: var(--dark-text);
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--bamboo-dark-green);
+                flex-direction: column;
+                padding: 1rem;
+                gap: 1rem;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero h2 {
+                font-size: 2.8rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2.3rem;
+            }
+
+            .cart-sidebar {
+                width: 100%;
+                right: -100%;
+            }
+
+            .newsletter-form {
+                flex-direction: column;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            }
+        }
+
+        /* Scroll to Top Button */
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--bamboo-dark-green);
+            color: var(--white);
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            cursor: pointer;
+            opacity: 0;
+            transition: all 0.3s;
+            z-index: 1000;
+            box-shadow: 0 5px 20px rgba(44, 103, 5, 0.4);
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+        }
+
+        .scroll-top:hover {
+            background: var(--bamboo-beige);
+            color: var(--dark-text);
+            transform: scale(1.15);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">
+                <div class="logo-img"></div>
+                <div>
+                    <h1>Bambo Baba</h1>
+                    <span>ECO LIVING</span>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#sustainability">Sustainability</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Real Bamboo Forest -->
+    <section class="hero" id="home">
+        <h2>Live Naturally, Live Better</h2>
+        <p>Discover our handcrafted bamboo collection - sustainable, elegant, and eco-friendly products for modern living</p>
+        <button class="cta-button" onclick="scrollToProducts()">
+            <i class="fas fa-leaf"></i> Explore Collection
+        </button>
+    </section>
+
+    <!-- Features with Bamboo Images -->
+    <section class="features">
+        <div class="feature-card">
+            <div class="feature-icon" style="background-image: url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=200&h=200&fit=crop');"></div>
+            <h3>100% Eco-Friendly</h3>
+            <p>Made from sustainable bamboo, nature's renewable resource</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon" style="background-image: url('https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=200&h=200&fit=crop');"></div>
+            <h3>Handcrafted Quality</h3>
+            <p>Each piece carefully crafted by skilled artisans</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon" style="background-image: url('https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?w=200&h=200&fit=crop');"></div>
+            <h3>Carbon Neutral</h3>
+            <p>Reducing environmental impact with every purchase</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon" style="background-image: url('https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?w=200&h=200&fit=crop');"></div>
+            <h3>Free Shipping</h3>
+            <p>Free delivery on orders above ₹999</p>
+        </div>
+    </section>
+
+    <!-- Products Section with Real Product Images -->
+    <section class="products-section" id="products">
+        <h2 class="section-title">Our Bamboo Collection</h2>
+        <p class="section-subtitle">Sustainably sourced, beautifully crafted</p>
+        
+        <div class="filter-tabs">
+            <button class="filter-btn active" onclick="filterProducts('all')">All Products</button>
+            <button class="filter-btn" onclick="filterProducts('kitchen')">Kitchen</button>
+            <button class="filter-btn" onclick="filterProducts('home')">Home Decor</button>
+            <button class="filter-btn" onclick="filterProducts('personal')">Personal Care</button>
+            <button class="filter-btn" onclick="filterProducts('furniture')">Furniture</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+    </section>
+
+    <!-- Newsletter with Bamboo Background -->
+    <section class="newsletter">
+        <h3>Join Our Green Community</h3>
+        <p>Subscribe for exclusive offers, sustainability tips, and new product launches</p>
+        <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+            <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+            <button type="submit" class="newsletter-btn">
+                <i class="fas fa-paper-plane"></i> Subscribe
+            </button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Bambo Baba</h4>
+                <p>We're committed to bringing sustainable bamboo products to your home, reducing plastic waste one product at a time.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#products">Shop</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Wholesale</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Care</h4>
+                <ul>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Returns & Refunds</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Contact Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                    <li><i class="fas fa-envelope"></i> hello@bambobaba.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Guwahati, Assam, India</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Bambo Baba. All rights reserved. | Made with 💚 for Mother Earth</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" onclick="toggleCart()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p style="text-align: center; padding: 2rem; color: #999;">Your cart is empty</p>
+        </div>
+        <div class="cart-total">
+            <h3>Total: ₹<span id="cartTotal">0</span></h3>
+            <button class="checkout-btn" onclick="checkout()">
+                <i class="fas fa-check-circle"></i> Checkout via WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <!-- Scroll to Top -->
+    <div class="scroll-top" id="scrollTop" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script>
+        // Products Database with Real Bamboo Product Images from Unsplash
+        const products = [
+            {
+                id: 1,
+                name: "Bamboo Cutlery Set",
+                category: "kitchen",
+                price: 499,
+                image: "https://envaplax.com/cdn/shop/files/BambooCutlerySet_1__1.jpg?v=1704435503&width=1080",
+                description: "Eco-friendly 24-piece cutlery set for daily use",
+                rating: 5,
+                badge: "Bestseller"
+            },
+            {
+                id: 2,
+                name: "Bamboo Serving Tray",
+                category: "kitchen",
+                price: 799,
+                image: "https://nestasia.in/cdn/shop/files/bamboo-wood-tray-set_1.jpg?v=1731392953&width=600",
+                description: "Elegant serving tray perfect for entertaining",
+                rating: 5,
+                badge: "New"
+            },
+            {
+                id: 3,
+                name: "Bamboo Storage Baskets",
+                category: "home",
+                price: 649,
+                image: "https://nestasia.in/cdn/shop/files/sustainable-elegant-kauna-storage-baskets-set-of-3.jpg?v=1724318522&width=800",
+                description: "Set of 3 versatile storage baskets",
+                rating: 4,
+                badge: ""
+            },
+            {
+                id: 4,
+                name: "Bamboo Toothbrush Set",
+                category: "personal",
+                price: 199,
+                image: "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?w=600&h=600&fit=crop",
+                description: "Pack of 4 biodegradable toothbrushes",
+                rating: 5,
+                badge: "Eco Choice"
+            },
+            {
+                id: 5,
+                name: "Bamboo Laptop Stand",
+                category: "furniture",
+                price: 1299,
+                image: "https://tse1.explicit.bing.net/th/id/OIP.jdHo4SaKudlCBDTZLh8sYQHaLH?rs=1&pid=ImgDetMain&o=7&rm=3",
+                description: "Ergonomic adjustable laptop stand",
+                rating: 5,
+                badge: ""
+            },
+            {
+                id: 6,
+                name: "Bamboo Cutting Board",
+                category: "kitchen",
+                price: 549,
+                image: "https://nestasia.in/cdn/shop/files/NaturalBambooServingPlatterSetOf3_4.jpg?v=1756217200&width=600",
+                description: "Durable cutting board with juice groove",
+                rating: 5,
+                badge: ""
+            },
+            {
+                id: 7,
+                name: "Bamboo Wall Shelf",
+                category: "home",
+                price: 899,
+                image: "https://m.media-amazon.com/images/I/712YDrUSI2L._SX679_.jpg",
+                description: "Floating wall shelf for modern homes",
+                rating: 4,
+                badge: ""
+            },
+            {
+                id: 8,
+                name: "Bamboo Coffee Mug",
+                category: "kitchen",
+                price: 299,
+                image: "https://ii1.pepperfry.com/media/catalog/product/b/a/1600x1760/bamboo-coffee-mug---set-of-4-bamboo-coffee-mug---set-of-4-k8s7iq.jpg",
+                description: "Reusable travel mug with silicone lid",
+                rating: 5,
+                badge: "Hot"
+            },
+            {
+                id: 9,
+                name: "Bamboo Soap Dish",
+                category: "personal",
+                price: 149,
+                image: "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQYHF39BivAOyyg0iCpwkQtt3l78nJXWqFZqDJfUBtPL62scxIgxNMg2cRlUc0ppVA5WBkZy7-DZ5ZKmZvhwdmPAjk6m3J6p7_TdTN8kH4",
+                description: "Natural soap holder with drainage",
+                rating: 4,
+                badge: ""
+            },
+            {
+                id: 10,
+                name: "Bamboo Desk Organizer",
+                category: "furniture",
+                price: 749,
+                image: "https://images-cdn.ubuy.co.id/65056b7b3032c349a96e0914-pandorama-bamboo-desk-organizer-with.jpg",
+                description: "Multi-compartment desk organizer",
+                rating: 5,
+                badge: ""
+            },
+            {
+                id: 11,
+                name: "Bamboo Plant Stand",
+                category: "home",
+                price: 1099,
+                image: "https://ouchcart.com/cdn/shop/files/Bernadine_Semas_Bamboo_Plant_Shelf_Stand_8_Tier_for_Indoor_and_Outdoor_Use-1151824968_4_1024x.webp?v=1746689940",
+                description: "3-tier plant display stand",
+                rating: 5,
+                badge: "New"
+            },
+            {
+                id: 12,
+                name: "Bamboo Water Bottle",
+                category: "personal",
+                price: 599,
+                image: "https://m.media-amazon.com/images/I/31pvaM0rfBL.jpg",
+                description: "Insulated bamboo water bottle 500ml",
+                rating: 4,
+                badge: ""
+            }
+        ];
+
+        let cart = [];
+        let currentFilter = 'all';
+
+        // Display Products with Real Images
+        function displayProducts(filter = 'all') {
+            const grid = document.getElementById('productsGrid');
+            const filteredProducts = filter === 'all' 
+                ? products 
+                : products.filter(p => p.category === filter);
+
+            grid.innerHTML = filteredProducts.map(product => `
+                <div class="product-card" data-category="${product.category}">
+                    <div class="product-image" style="background-image: url('${product.image}');">
+                        ${product.badge ? `<div class="product-badge">${product.badge}</div>` : ''}
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">${product.category}</div>
+                        <div class="product-rating">
+                            ${'<span class="star">★</span>'.repeat(product.rating)}
+                        </div>
+                        <h3 class="product-name">${product.name}</h3>
+                        <p class="product-description">${product.description}</p>
+                        <div class="product-price">
+                            <span class="price">₹${product.price}</span>
+                            <button class="add-to-cart" onclick="addToCart(${product.id})">
+                                <i class="fas fa-cart-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Filter Products
+        function filterProducts(category) {
+            currentFilter = category;
+            displayProducts(category);
+            
+            // Update active button
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+        }
+
+        // Add to Cart
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            const existingItem = cart.find(item => item.id === productId);
+
+            if (existingItem) {
+                existingItem.quantity++;
+            } else {
+                cart.push({ ...product, quantity: 1 });
+            }
+
+            updateCart();
+            showNotification('Added to cart! 🛒');
+        }
+
+        // Update Cart Display
+        function updateCart() {
+            const cartCount = document.getElementById('cartCount');
+            const cartItems = document.getElementById('cartItems');
+            const cartTotal = document.getElementById('cartTotal');
+
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+
+            cartCount.textContent = totalItems;
+            cartTotal.textContent = totalPrice;
+
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<p style="text-align: center; padding: 2rem; color: #999;">Your cart is empty</p>';
+            } else {
+                cartItems.innerHTML = cart.map(item => `
+                    <div class="cart-item">
+                        <div class="cart-item-image" style="background-image: url('${item.image}');"></div>
+                        <div class="cart-item-info">
+                            <h4>${item.name}</h4>
+                            <p>₹${item.price} × ${item.quantity}</p>
+                        </div>
+                        <button onclick="removeFromCart(${item.id})" style="background: none; border: none; color: #e74c3c; cursor: pointer; font-size: 1.2rem;">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                `).join('');
+            }
+        }
+
+        // Remove from Cart
+        function removeFromCart(productId) {
+            cart = cart.filter(item => item.id !== productId);
+            updateCart();
+            showNotification('Item removed from cart');
+        }
+
+        // Toggle Cart
+        function toggleCart() {
+            const cartSidebar = document.getElementById('cartSidebar');
+            cartSidebar.classList.toggle('active');
+        }
+
+        // Toggle Mobile Menu
+        function toggleMobileMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Checkout via WhatsApp
+        function checkout() {
+            if (cart.length === 0) {
+                alert('Your cart is empty!');
+                return;
+            }
+
+            const orderDetails = cart.map(item => 
+                `${item.name} - ₹${item.price} × ${item.quantity}`
+            ).join('%0A');
+            
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const message = `Hello Bambo Baba!%0A%0AI would like to order:%0A${orderDetails}%0A%0ATotal: ₹${total}%0A%0APlease confirm my order.`;
+            
+            window.open(`https://wa.me/919876543210?text=${message}`, '_blank');
+        }
+
+        // Scroll to Products
+        function scrollToProducts() {
+            document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Scroll to Top
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Handle Newsletter
+        function handleNewsletter(event) {
+            event.preventDefault();
+            const email = event.target[0].value;
+            showNotification('Thank you for subscribing! 🌿');
+            event.target.reset();
+        }
+
+        // Show Notification
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 100px;
+                right: 20px;
+                background: var(--bamboo-dark-green);
+                color: white;
+                padding: 1rem 2rem;
+                border-radius: 10px;
+                box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+                z-index: 3000;
+                animation: slideIn 0.3s ease-out;
+            `;
+            notification.textContent = message;
+            document.body.appendChild(notification);
+
+            setTimeout(() => {
+                notification.style.animation = 'slideOut 0.3s ease-out';
+                setTimeout(() => notification.remove(), 300);
+            }, 2500);
+        }
+
+        // Scroll Events
+        window.addEventListener('scroll', () => {
+            const scrollTop = document.getElementById('scrollTop');
+            if (window.pageYOffset > 300) {
+                scrollTop.classList.add('visible');
+            } else {
+                scrollTop.classList.remove('visible');
+            }
+        });
+
+        // Initialize
+        displayProducts();
+    </script>
+</body>
+</html>
